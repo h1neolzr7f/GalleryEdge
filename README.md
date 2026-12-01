@@ -121,12 +121,16 @@ ge-demo seed && ge-demo serve   # 纯合成演示站 http://127.0.0.1:8787
 ### Setup
 
 ```bash
-pip install -e ".[dev,panel]"
+pip install -e ".[dev]"
 ge-panel --setup          # localhost wizard
 # or double-click scripts/GalleryEdge-Setup.command / .bat
 ge-panel --config <data-dir>/config.json
+# or one-command Docker demo gallery
+make docker-up
+# run reproducible local core benchmarks (FTS5 + AES-256-GCM Vault)
+make bench
 ```
 
-Beginner guide (Chinese UI screenshots): [docs/小白上手.md](docs/小白上手.md).
+Architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) · Benchmarks: [docs/BENCHMARKS.md](docs/BENCHMARKS.md) · Beginner guide (Chinese UI screenshots): [docs/小白上手.md](docs/小白上手.md).
 
 License: [MIT](LICENSE).
